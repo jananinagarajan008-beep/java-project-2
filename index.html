@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Timeline of History</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#"><span class="brand-icon">⌛</span><span>HISTORY<span class="brand-light">LINE</span><small>Explore the moments that shaped our world</small></span></a>
+    <span class="header-tag">A JOURNEY THROUGH TIME</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="eyebrow">THE PAST, MADE INTERACTIVE</span>
+      <h1>Every moment has<br><em>a story.</em></h1>
+      <p>Travel through important events in world and Indian history. Choose an era, explore an event, and discover why it matters.</p>
+      <a class="explore-link" href="#timeline">Explore the timeline <span>↓</span></a>
+    </section>
+
+    <section class="timeline-section" id="timeline">
+      <div class="section-top">
+        <div><span class="eyebrow">CHRONOLOGICAL EXPLORER</span><h2>Explore the timeline</h2><p>Select a period or search for an event.</p></div>
+        <div class="event-count"><strong id="eventCount">16</strong><span>EVENTS</span></div>
+      </div>
+
+      <div class="controls">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search events, people or places..." aria-label="Search timeline"></label>
+        <div class="filters" role="group" aria-label="Filter events by category">
+          <button class="filter active" data-filter="All">All events</button>
+          <button class="filter" data-filter="India">India</button>
+          <button class="filter" data-filter="World">World</button>
+          <button class="filter" data-filter="Science">Science</button>
+          <button class="filter" data-filter="Culture">Culture</button>
+        </div>
+      </div>
+
+      <div class="era-strip">
+        <button class="era active" data-era="all"><span>ALL</span><strong>All time</strong></button>
+        <button class="era" data-era="ancient"><span>3000 BCE – 500 CE</span><strong>Ancient</strong></button>
+        <button class="era" data-era="medieval"><span>500 – 1500</span><strong>Medieval</strong></button>
+        <button class="era" data-era="modern"><span>1500 – 1900</span><strong>Modern</strong></button>
+        <button class="era" data-era="contemporary"><span>1900 – Today</span><strong>Contemporary</strong></button>
+      </div>
+
+      <div class="timeline-layout">
+        <div class="timeline-list" id="timelineList" aria-live="polite"></div>
+        <aside class="detail-card" id="detailCard">
+          <div class="detail-art"><span id="detailSymbol">✦</span><small>FEATURED MOMENT</small></div>
+          <div class="detail-content">
+            <span class="detail-date" id="detailDate">SELECT AN EVENT</span>
+            <h3 id="detailTitle">History is waiting.</h3>
+            <p id="detailDescription">Choose any event on the timeline to discover its story and historical importance.</p>
+            <div class="detail-meta"><span>✧</span><span id="detailCategory">Interactive history explorer</span></div>
+          </div>
+        </aside>
+      </div>
+      <p class="no-results" id="noResults" hidden>No events found. Try another search or filter.</p>
+    </section>
+
+    <section class="fact-banner">
+      <span class="fact-icon">✦</span>
+      <div><span class="eyebrow">DID YOU KNOW?</span><h2>History connects yesterday to today.</h2><p>Every discovery, movement and milestone leaves a mark on the world we live in.</p></div>
+    </section>
+  </main>
+
+  <footer>HISTORYLINE <span>·</span> Learn from the past. Understand the present.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
